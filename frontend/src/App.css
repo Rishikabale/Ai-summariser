@@ -1,0 +1,110 @@
+/* frontend/src/App.css */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #282c34;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+.App {
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.App-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+}
+
+.App-header h1 {
+  margin-bottom: 10px;
+}
+
+.App-header p {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+.uploader-container {
+  background-color: #3a3f4b;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 30px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Style the file input */
+input[type="file"] {
+  color: #ccc;
+  background-color: #4a505c;
+  border-radius: 4px;
+  padding: 8px;
+}
+/* Style the file input button (pseudo-element) */
+input[type="file"]::file-selector-button {
+  font-weight: bold;
+  color: #282c34;
+  background-color: #61dafb;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+input[type="file"]::file-selector-button:hover {
+  background-color: #5ac8e6;
+}
+
+
+button {
+  background-color: #61dafb; /* React blue */
+  color: #282c34;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 24px;
+  cursor: pointer;
+  margin-left: 20px;
+  transition: all 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #ffffff;
+}
+
+button:disabled {
+  background-color: #555;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.results-container {
+  background-color: #3a3f4b;
+  border-radius: 12px;
+  padding: 10px 30px 30px 30px;
+  margin-top: 40px;
+  text-align: left;
+  width: 100%;
+}
+
+.summary-text {
+  background-color: #282c34;
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  white-space: pre-wrap; /* This makes the text wrap */
+  word-wrap: break-word; /* And breaks long words */
+}
